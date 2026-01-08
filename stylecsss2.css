@@ -1,0 +1,103 @@
+/* Dark Mode Styles */
+[data-theme="dark"] {
+    --primary-color: #ff9900;
+    --primary-dark: #e68a00;
+    --secondary-color: #37475a;
+    --background-color: #131921;
+    --surface-color: #232f3e;
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --text-tertiary: #999999;
+    --border-color: #37475a;
+}
+
+[data-theme="dark"] .product-card,
+[data-theme="dark"] .category-card,
+[data-theme="dark"] .feature {
+    background-color: #1a1f2c;
+}
+
+[data-theme="dark"] .search-box,
+[data-theme="dark"] .search-suggestions,
+[data-theme="dark"] .dropdown-content {
+    background-color: #232f3e;
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] #search-input {
+    background-color: #232f3e;
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .search-suggestion-item {
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .search-suggestion-item:hover {
+    background-color: #37475a;
+}
+
+[data-theme="dark"] .nav-menu a:hover {
+    background-color: rgba(255,255,255,0.1);
+}
+
+[data-theme="dark"] .btn-outline {
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .btn-outline:hover {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+[data-theme="dark"] .size-btn {
+    background-color: #232f3e;
+    border-color: var(--border-color);
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .size-btn:hover,
+[data-theme="dark"] .size-btn.active {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+[data-theme="dark"] .cart-sidebar,
+[data-theme="dark"] .modal-content {
+    background-color: var(--background-color);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .close-cart,
+[data-theme="dark"] .close-modal {
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .newsletter-form input {
+    background-color: #232f3e;
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .footer-col ul li a,
+[data-theme="dark"] .footer-col p {
+    color: #aaa;
+}
+
+[data-theme="dark"] .footer {
+    background-color: #0f141e;
+}
+
+[data-theme="dark"] .product-overlay {
+    background-color: rgba(0,0,0,0.7);
+}
+
+[data-theme="dark"] .product-actions {
+    background-color: var(--surface-color);
+    color: var(--text-primary);
+}
+
+[data-theme="dark"] .product-actions:hover {
+    background-color: var(--primary-color);
+}
